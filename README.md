@@ -10,7 +10,7 @@ Learn how to build an intelligent RAG system with agentic capabilities using **P
 
 ## Project Preview
 
-![Demo Preview of Agentic RAG AI Chatbot Interface](./public/agentic-rag-ui.png)
+![Demo Preview of Agentic RAG AI Chatbot Interface](./frontend/public/agentic-rag-ui.png)
 
 ---
 
