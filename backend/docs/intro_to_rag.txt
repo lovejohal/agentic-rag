@@ -1,0 +1,18 @@
+Retrieval-Augmented Generation (RAG) Overview
+
+RAG is a technique that enhances large language models by providing them with relevant context from external knowledge sources. Instead of relying solely on the model's training data, RAG retrieves relevant information from a knowledge base and includes it in the prompt.
+
+How RAG Works:
+1. A user asks a question
+2. The question is converted into an embedding (vector)
+3. Similar embeddings are retrieved from a vector database
+4. Retrieved documents are provided as context to the LLM
+5. The LLM generates an answer based on the context
+
+Benefits of RAG:
+- Reduces hallucinations by grounding responses in real data
+- Enables models to access up-to-date information
+- Allows domain-specific knowledge without retraining
+- More cost-effective than fine-tuning for many use cases
+
+Agentic RAG takes this further by adding reasoning, memory, and tool usage capabilities.
