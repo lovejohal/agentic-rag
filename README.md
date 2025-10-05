@@ -18,8 +18,7 @@ Learn how to build an intelligent RAG system with agentic capabilities using **P
 
 - [Next.js](https://nextjs.org/)  
 - [Node.js](https://nodejs.org/)  
-- [LangChain](https://www.langchain.com/)  
-- [OpenAI GPT](https://openai.com/)
+- [LangChain](https://www.langchain.com/) 
 
 ---
 
